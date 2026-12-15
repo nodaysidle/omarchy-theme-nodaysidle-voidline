@@ -1,0 +1,11 @@
+# Afterburn-inspired visual effects for omarchy-theme-nodaysidle-voidline
+rotate_speed = 50
+glow_range = 16
+glow_power = 3
+glow_alpha = "55"
+dim = 0.12
+cursor_fx = "hologram"
+ember_style = "pulse"
+ember_flare = "00E5FF"
+ember_ember = "1E90FF"
+ember_rust = "8A2BE2"
