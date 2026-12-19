@@ -9,10 +9,10 @@ theme[hi_fg]="#FFFFFF"
 theme[selected_bg]="#002B36"
 theme[selected_fg]="#00E5FF"
 
-theme[inactive_fg]="#3A4454"
-theme[graph_text]="#64748B"
+theme[inactive_fg]="#5D779B"
+theme[graph_text]="#76869D"
 theme[meter_bg]="#000000"
-theme[proc_misc]="#8A2BE2"
+theme[proc_misc]="#9B4AE6"
 
 theme[cpu_box]="#00E5FF"
 theme[mem_box]="#1E90FF"
@@ -35,7 +35,7 @@ theme[free_end]="#EEF2F6"
 
 theme[download_start]="#00E5FF"
 theme[download_mid]="#1E90FF"
-theme[download_end]="#8A2BE2"
+theme[download_end]="#9B4AE6"
 
 theme[upload_start]="#00FFB2"
 theme[upload_mid]="#00E5FF"

@@ -24,7 +24,7 @@ Anchored in an absolute `#000000` void ground with electric laser cyan telemetry
 | **Telemetry Red** | `#FF0055` | Critical alerts, thermal peaks, urgent notifications |
 | **Laser Emerald** | `#00FFB2` | Success states, upload meters, network pulse |
 | **Icy White** | `#EEF2F6` | Razor-sharp typography (JetBrains Mono Nerd Font) |
-| **Circuit Slate** | `#3A4454` | Inactive borders, metadata, code comments |
+| **Circuit Slate** | `#4D5A6F` | Inactive borders, metadata, code comments |
 
 ---
 
