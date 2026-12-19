@@ -15,7 +15,7 @@ active-border            = "#00E5FF"
 active-border-foreground = "#00E5FF"
 
 [controls]
-normal-color        = "#334155"
+normal-color        = "#5D779B"
 normal-fill-alpha   = 0.08
 normal-border       = "#1E293B"
 normal-border-width = 1
@@ -65,7 +65,7 @@ background-alpha = 1.00
 text             = "#EEF2F6"
 border           = "#00E5FF"
 border-alpha     = 0.90
-urgency-low      = "#334155"
+urgency-low      = "#5D779B"
 urgency-normal   = "#00E5FF"
 urgency-critical = "#FF0055"
 
