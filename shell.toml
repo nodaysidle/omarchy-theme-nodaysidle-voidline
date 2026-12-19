@@ -17,9 +17,9 @@ active-border-foreground = "#00E5FF"
 [controls]
 normal-color        = "#5D779B"
 normal-fill-alpha   = 0.08
-normal-border       = "#1E293B"
+normal-border       = "#425A81"
 normal-border-width = 1
-normal-border-alpha = 0.70
+normal-border-alpha = 1.0
 
 hover-cursor-color        = "#00E5FF"
 hover-cursor-fill-alpha   = 0.20
@@ -56,8 +56,8 @@ border-alpha     = 0.75
 background       = "#000000"
 background-alpha = 1.00
 text             = "#00E5FF"
-border           = "#005577"
-border-alpha     = 0.85
+border           = "#006086"
+border-alpha     = 1.0
 
 [notifications]
 background       = "#000000"
